@@ -1,5 +1,3 @@
-// Import necessary components and functions from react-router-dom.
-
 import {
     createBrowserRouter,
     createRoutesFromElements,
@@ -8,7 +6,8 @@ import {
 import { Layout } from "./pages/Layout";
 import { Home } from "./pages/Home";
 import { Single } from "./pages/Single";
-import { Demo } from "./pages/Demo";
+import { MovieDetails } from "./pages/MovieDetails";
+import { Favorites } from "./pages/Favorites";
 
 export const router = createBrowserRouter(
     createRoutesFromElements(
@@ -24,7 +23,8 @@ export const router = createBrowserRouter(
         {/* Nested Routes: Defines sub-routes within the BaseHome component. */}
         <Route path= "/" element={<Home />} />
         <Route path="/single/:theId" element={ <Single />} />  {/* Dynamic route for single items */}
-        <Route path="/demo" element={<Demo />} />
+        <Route path="/MovieDetails/:id" element={<MovieDetails />} />
+        <Route path="/Favorites" element={<Favorites/>} />
       </Route>
     )
 );
